@@ -1,11 +1,11 @@
 {
-  "generated": "2026-11-25T13:52:58Z",
+  "generated": "2026-12-10T09:49:57Z",
   "image": "vaultwarden",
   "tags": {
     "latest": {
       "app_version": "1.37.5",
       "arch": "amd64",
-      "generated": "2026-11-25T13:52:09Z",
+      "generated": "2026-12-10T09:49:11Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,21 +252,28 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "capnproto",
-            "version": "1.5.0"
+            "version": "1.5.0_1"
           },
           {
             "licenses": [
               "BSD4CLAUSE"
             ],
             "name": "cyrus-sasl",
-            "version": "2.1.28_6"
+            "version": "2.1.28_7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -274,14 +281,14 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "groff",
-            "version": "1.24.2"
+            "version": "1.24.2_1"
           },
           {
             "licenses": [
@@ -309,7 +316,7 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
@@ -331,7 +338,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
@@ -345,14 +352,14 @@
               "MIT"
             ],
             "name": "libunwind",
-            "version": "20250904"
+            "version": "20250904_1"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "mysql84-client",
-            "version": "8.4.13"
+            "version": "8.4.13.1"
           },
           {
             "licenses": [
@@ -373,7 +380,7 @@
               "OPENLDAP"
             ],
             "name": "openldap26-client",
-            "version": "2.6.15_1"
+            "version": "2.6.15_2"
           },
           {
             "licenses": [
@@ -388,7 +395,7 @@
               "GPLv1+"
             ],
             "name": "perl5",
-            "version": "5.42.3"
+            "version": "5.42.3_1"
           },
           {
             "licenses": [
@@ -399,10 +406,17 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
+          },
+          {
+            "licenses": [
               "PostgreSQL"
             ],
             "name": "postgresql18-client",
-            "version": "18.6"
+            "version": "18.7"
           },
           {
             "licenses": [
@@ -416,7 +430,7 @@
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -433,7 +447,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
@@ -447,7 +461,7 @@
       "source": "upstream",
       "summary": {
         "dotnet": 0,
-        "freebsd": 60,
+        "freebsd": 62,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -455,13 +469,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 60
+        "total": 62
       }
     },
     "pkg": {
       "app_version": "1.37.2_1",
       "arch": "amd64",
-      "generated": "2026-11-25T13:40:58Z",
+      "generated": "2026-12-10T09:30:35Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -708,21 +722,28 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "capnproto",
-            "version": "1.5.0"
+            "version": "1.5.0_1"
           },
           {
             "licenses": [
               "BSD4CLAUSE"
             ],
             "name": "cyrus-sasl",
-            "version": "2.1.28_6"
+            "version": "2.1.28_7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -730,21 +751,21 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "LGPL3"
             ],
             "name": "gmp",
-            "version": "6.3.0"
+            "version": "6.3.0_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "groff",
-            "version": "1.24.2"
+            "version": "1.24.2_1"
           },
           {
             "licenses": [
@@ -772,7 +793,7 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
@@ -794,7 +815,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.10.0_2,1"
+            "version": "1.10.0_3,1"
           },
           {
             "licenses": [
@@ -808,14 +829,14 @@
               "MIT"
             ],
             "name": "libunwind",
-            "version": "20250904"
+            "version": "20250904_1"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "mysql84-client",
-            "version": "8.4.13"
+            "version": "8.4.13.1"
           },
           {
             "licenses": [
@@ -823,7 +844,7 @@
               "GPLv2+"
             ],
             "name": "nettle",
-            "version": "3.10.2"
+            "version": "3.10.2_1"
           },
           {
             "licenses": [
@@ -844,7 +865,7 @@
               "OPENLDAP"
             ],
             "name": "openldap26-client",
-            "version": "2.6.15_1"
+            "version": "2.6.15_2"
           },
           {
             "licenses": [
@@ -859,7 +880,7 @@
               "GPLv1+"
             ],
             "name": "perl5",
-            "version": "5.42.3"
+            "version": "5.42.3_1"
           },
           {
             "licenses": [
@@ -870,10 +891,17 @@
           },
           {
             "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
+          },
+          {
+            "licenses": [
               "PostgreSQL"
             ],
             "name": "postgresql18-client",
-            "version": "18.6"
+            "version": "18.7"
           },
           {
             "licenses": [
@@ -887,7 +915,7 @@
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -918,7 +946,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.5.7_3"
           }
         ],
         "go": [],
@@ -932,7 +960,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 64,
+        "freebsd": 66,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -940,13 +968,13 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 64
+        "total": 66
       }
     },
     "pkg-latest": {
       "app_version": "1.37.5",
       "arch": "amd64",
-      "generated": "2026-11-25T13:40:08Z",
+      "generated": "2026-12-10T09:31:20Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1193,21 +1221,28 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.132"
+            "version": "3.134"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "capnproto",
-            "version": "1.5.0"
+            "version": "1.5.0_1"
           },
           {
             "licenses": [
               "BSD4CLAUSE"
             ],
             "name": "cyrus-sasl",
-            "version": "2.1.28_6"
+            "version": "2.1.28_7"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "dsu",
+            "version": "0.1.1"
           },
           {
             "licenses": [
@@ -1215,21 +1250,21 @@
               "LGPL21+"
             ],
             "name": "gettext-runtime",
-            "version": "1.0_1"
+            "version": "1.0_2"
           },
           {
             "licenses": [
               "LGPL3"
             ],
             "name": "gmp",
-            "version": "6.3.0"
+            "version": "6.3.0_1"
           },
           {
             "licenses": [
               "GPLv3+"
             ],
             "name": "groff",
-            "version": "1.25.0"
+            "version": "1.25.0_1"
           },
           {
             "licenses": [
@@ -1257,7 +1292,7 @@
               "BSD2CLAUSE"
             ],
             "name": "libedit",
-            "version": "3.1.20260512,1"
+            "version": "3.1.20260512_1,1"
           },
           {
             "licenses": [
@@ -1279,7 +1314,7 @@
               "GPLv2"
             ],
             "name": "liblz4",
-            "version": "1.11.1,1"
+            "version": "1.11.1_1,1"
           },
           {
             "licenses": [
@@ -1293,14 +1328,14 @@
               "MIT"
             ],
             "name": "libunwind",
-            "version": "20250904"
+            "version": "20250904_1"
           },
           {
             "licenses": [
               "GPLv2"
             ],
             "name": "mysql84-client",
-            "version": "8.4.13"
+            "version": "8.4.13.1"
           },
           {
             "licenses": [
@@ -1308,14 +1343,14 @@
               "GPLv2+"
             ],
             "name": "nettle",
-            "version": "3.10.2"
+            "version": "3.10.2_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "nginx",
-            "version": "1.30.7,3"
+            "version": "1.30.7_2,3"
           },
           {
             "licenses": [
@@ -1329,7 +1364,7 @@
               "OPENLDAP"
             ],
             "name": "openldap26-client",
-            "version": "2.6.16"
+            "version": "2.6.16_1"
           },
           {
             "licenses": [
@@ -1340,18 +1375,25 @@
           },
           {
             "licenses": [
-              "ART10",
-              "GPLv1+"
+              "Artistic-dist",
+              "GPL-1.0-only"
             ],
             "name": "perl5",
-            "version": "5.42.3"
+            "version": "5.42.3_1"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
+          },
+          {
+            "licenses": [
+              "BSD2CLAUSE"
+            ],
+            "name": "pkg-slim",
+            "version": "0.1.3"
           },
           {
             "licenses": [
@@ -1372,7 +1414,7 @@
               "GPLv3"
             ],
             "name": "readline",
-            "version": "8.3.6"
+            "version": "8.3.6_1"
           },
           {
             "licenses": [
@@ -1403,7 +1445,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_2"
+            "version": "1.6.0"
           }
         ],
         "go": [],
@@ -1417,7 +1459,7 @@
       "source": "pkg",
       "summary": {
         "dotnet": 0,
-        "freebsd": 64,
+        "freebsd": 66,
         "go": 0,
         "java": 0,
         "node": 0,
@@ -1425,7 +1467,7 @@
         "python": 0,
         "ruby": 0,
         "rust": 0,
-        "total": 64
+        "total": 66
       }
     }
   }
