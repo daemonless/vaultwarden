@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-14T14:46:55Z",
+  "generated": "2026-12-18T15:48:53Z",
   "image": "vaultwarden",
   "tags": {
     "latest": {
@@ -972,9 +972,9 @@
       }
     },
     "pkg-latest": {
-      "app_version": "1.37.5",
+      "app_version": "1.37.5_1",
       "arch": "amd64",
-      "generated": "2026-12-14T14:27:30Z",
+      "generated": "2026-12-18T15:48:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -1430,7 +1430,7 @@
               "GPLv3"
             ],
             "name": "vaultwarden",
-            "version": "1.37.5"
+            "version": "1.37.5_1"
           },
           {
             "licenses": [
