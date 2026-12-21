@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-18T15:48:53Z",
+  "generated": "2026-12-21T00:28:37Z",
   "image": "vaultwarden",
   "tags": {
     "latest": {
-      "app_version": "1.37.5",
+      "app_version": "1.38.0",
       "arch": "amd64",
-      "generated": "2026-12-14T14:46:05Z",
+      "generated": "2026-12-21T00:27:45Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
